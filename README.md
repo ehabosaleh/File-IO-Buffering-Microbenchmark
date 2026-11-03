@@ -60,5 +60,3 @@ After compilation the executable will be located at: `bin/fileio`. Examples:
 ./fileio --mode=odirect --size-bytes=1048576
 
 ```
-
-
