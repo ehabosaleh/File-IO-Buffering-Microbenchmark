@@ -6,7 +6,6 @@ Writing data to the disk goes throw the follwing I/O data path:
    ```char *buf = malloc(256);```
    
 2. STDIO Buffer (SB):
-   
    This is inside the libc layer, i.e, printf(), fwrite(), fputc() ..etc.
    The data is copied from the user buffer to the stdio buffer and stays here until it is flushed later to the kernel buffer or the kernel page cache.  the movement from the SB to the KPC is triggered by new line, the buffer is full, program exits or by using `fflush()`
    
