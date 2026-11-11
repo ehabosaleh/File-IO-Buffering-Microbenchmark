@@ -11,7 +11,6 @@ void usage(char *prog){
     	printf("  odirect: Moving data from UB to Disk\n");
     	exit(1);
 }
-
 int main(int argc,char*argv[]){
 	char *mode=NULL;
 	mode="write";
